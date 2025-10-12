@@ -1,6 +1,7 @@
 import pytest
 from streak import longest_positive_streak
 
+
 def test_empty_list():
     """Test that an empty list returns a streak of 0."""
     assert longest_positive_streak([]) == 0
